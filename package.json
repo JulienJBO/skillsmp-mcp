@@ -1,0 +1,51 @@
+{
+  "name": "@julienjbo/skillsmp-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that wraps the SkillsMP API",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "skillsmp-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run check && npm run build",
+    "pack:dry-run": "npm pack --dry-run"
+  },
+  "keywords": [
+    "mcp",
+    "skillsmp"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JulienJBO/skillsmp-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JulienJBO/skillsmp-mcp/issues"
+  },
+  "homepage": "https://github.com/JulienJBO/skillsmp-mcp#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
