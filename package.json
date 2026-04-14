@@ -1,11 +1,11 @@
 {
-  "name": "@julienjbo/skillsmp-mcp",
+  "name": "@kefjbo/skillsmp-mcp",
   "version": "0.1.0",
   "description": "MCP server that wraps the SkillsMP API",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "skillsmp-mcp": "./dist/index.js"
+    "skillsmp-mcp": "dist/index.js"
   },
   "files": [
     "dist"
